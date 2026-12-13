@@ -13,6 +13,7 @@ If you think its ratted just dont install it, or check the source code. Like you
 |---|---|
 | **Developer** | Icy Games LLC |
 | **Platforms** | Meta Quest 1/2/3/3S/Pro, PCVR |
+| **License** | UnLicense |
 
 ## Credits
 
