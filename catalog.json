@@ -1864,7 +1864,8 @@
         "BundledItems": [
           "VIP_SUIT",
           "VIP_HAT",
-          "VIP_TAG"
+          "VIP_TAG",
+          "VIP_Skin"
         ],
         "BundledResultTables": [],
         "BundledVirtualCurrencies": {
@@ -3916,6 +3917,33 @@
       "Description": null,
       "VirtualCurrencyPrices": {
         "GD": 1000
+      },
+      "RealCurrencyPrices": {},
+      "Tags": [],
+      "CustomData": null,
+      "Consumable": {
+        "UsageCount": null,
+        "UsagePeriod": null,
+        "UsagePeriodGroup": null
+      },
+      "Container": null,
+      "Bundle": null,
+      "CanBecomeCharacter": false,
+      "IsStackable": false,
+      "IsTradable": false,
+      "ItemImageUrl": null,
+      "IsLimitedEdition": false,
+      "InitialLimitedEditionCount": 0,
+      "ActivatedMembership": null
+    },
+    {
+      "ItemId": "VIP_SKIN",
+      "ItemClass": "SKIN",
+      "CatalogVersion": "Main",
+      "DisplayName": "VIA Skin",
+      "Description": null,
+      "VirtualCurrencyPrices": {
+        "GD": 0
       },
       "RealCurrencyPrices": {},
       "Tags": [],
