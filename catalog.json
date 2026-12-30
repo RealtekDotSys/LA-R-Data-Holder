@@ -4074,7 +4074,7 @@
     },
     {
       "ItemId": "SawRunner",
-      "ItemClass": "MONSTER",
+      "ItemClass": "MonsterSkin",
       "CatalogVersion": "Main",
       "DisplayName": "Saw-Runner",
       "Description": "BOIII SAWWS",
